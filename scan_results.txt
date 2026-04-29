@@ -1,0 +1,2 @@
+[*] Found 1 forms on http://zero.webappsecurity.com/login.html
+[+] No SQL Injection vulnerabilities found.
